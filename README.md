@@ -7,8 +7,13 @@
 
 
 <p align="center">
-  <strong>Founder &amp; Principal Engineer at <a href="https://residual-labs.fr/">Residual Labs</a></strong><br/>
-  Systems · Verification · Applied AI
+  <strong>Fondateur &amp; ingénieur logiciel — Founder &amp; Software Engineer</strong><br/>
+  Fondateur de <a href="https://residual-labs.fr/">Residual Labs</a> · Systems · Verification · Applied AI
+</p>
+
+<p align="center">
+  <a href="https://residual-labs.fr/">residual-labs.fr</a> ·
+  <a href="https://residual-labs.fr/about">residual-labs.fr/about</a>
 </p>
 
 
@@ -28,6 +33,18 @@
 
 ## About
 
+
+**Zakaria Gharzouli** is a software engineer and the founder of
+[Residual Labs](https://residual-labs.fr/), an engineering laboratory based in
+Paris, France. He is the creator of [SPARDA](https://github.com/zakariagharzouli/sparda),
+the verification layer for AI-written code.
+
+_Zakaria Gharzouli est ingénieur logiciel et fondateur de
+[Residual Labs](https://residual-labs.fr/), laboratoire d'ingénierie basé à
+Paris. Il conçoit SPARDA, la couche de vérification du code écrit par l'IA._
+
+- **Site officiel** — <https://residual-labs.fr/>
+- **Profil / biographie** — <https://residual-labs.fr/about>
 
 I design software systems for work that cannot rely on approximation alone:
 tools that are inspectable, deterministic where it matters, and explicit about
