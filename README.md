@@ -20,7 +20,7 @@
 <p align="center">
   <a href="https://residual-labs.fr/"><img alt="Website" src="https://img.shields.io/badge/Website-0B0B0A?style=for-the-badge&amp;logo=vercel&amp;logoColor=FF6600"></a>
   <a href="https://github.com/zakariagharzouli/sparda"><img alt="SPARDA" src="https://img.shields.io/badge/SPARDA-0B0B0A?style=for-the-badge&amp;logo=github&amp;logoColor=FF6600"></a>
-  <a href="https://www.linkedin.com/in/zakaria-gharzouli-05559a1a5/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B0B0A?style=for-the-badge&amp;logo=linkedin&amp;logoColor=FF6600"></a>
+  <a href="https://www.linkedin.com/in/zakariagharzouli"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B0B0A?style=for-the-badge&amp;logo=linkedin&amp;logoColor=FF6600"></a>
   <a href="mailto:contact@residual-labs.fr"><img alt="Contact" src="https://img.shields.io/badge/Contact-0B0B0A?style=for-the-badge&amp;logo=gmail&amp;logoColor=FF6600"></a>
 </p>
 
