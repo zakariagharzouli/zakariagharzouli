@@ -46,7 +46,7 @@ Create a screenshot with timed steps, click markers, and notes. Ghostframe Repla
 
 ### Elsehold
 
-<a href="https://elsehold.residual-labs.fr/"><img src="https://raw.githubusercontent.com/zakariagharzouli/elsehold-restoration-hub/main/public/illustrations/01-sauvegarde-repartie.webp" alt="Elsehold diagram showing four fragments distributed across separate storage locations" width="720"></a>
+<a href="https://elsehold.residual-labs.fr/"><img src="https://raw.githubusercontent.com/zakariagharzouli/elsehold-restoration-hub/main/public/brand/elsehold-icone-app-512.png" alt="Elsehold app icon" width="144" height="144"></a>
 
 Split a file into three data fragments and one XOR parity fragment. Elsehold restores the file from any three intact, distinct fragments from the same set and verifies the result with SHA-256. The browser app also helps you test loss scenarios before relying on a backup.
 
@@ -59,6 +59,22 @@ Split a file into three data fragments and one XOR parity fragment. Elsehold res
 A notebook and progress dashboard with handwriting, typed notes, PDF export, goals, and a check-in calendar. The public demo runs in the browser with example data and stores changes locally.
 
 [Try the free demo](https://page-and-pace.residual-labs.fr/)
+
+### Residual Audit
+
+<a href="https://audit.residual-labs.fr/"><img src="https://raw.githubusercontent.com/zakariagharzouli/elsehold-restoration-hub/main/public/brand/outils/audit.svg" alt="Residual Audit logo" width="96" height="96"></a>
+
+Residual Audit checks a website's performance, search visibility, and publicly observable security signals. It reports the findings so teams can prioritize fixes.
+
+[Residual Audit](https://audit.residual-labs.fr/) · [API documentation](https://audit.residual-labs.fr/docs)
+
+### Residual Reach
+
+<a href="https://reach.residual-labs.fr/"><img src="https://raw.githubusercontent.com/zakariagharzouli/elsehold-restoration-hub/main/public/brand/outils/reach.svg" alt="Residual Reach logo" width="96" height="96"></a>
+
+Residual Reach helps teams find local B2B prospects and prepare tailored outreach drafts using technical website audit findings. Teams can review the drafts before sending.
+
+[Residual Reach](https://reach.residual-labs.fr/) · [Residual Labs tools](https://residual-labs.fr/outils)
 
 ## Recherche et ingénierie
 
