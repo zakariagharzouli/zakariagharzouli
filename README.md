@@ -46,7 +46,10 @@ Create a screenshot with timed steps, click markers, and notes. Ghostframe Repla
 
 ### Elsehold
 
-<a href="https://elsehold.residual-labs.fr/"><img src="https://raw.githubusercontent.com/zakariagharzouli/elsehold-restoration-hub/main/public/brand/elsehold-icone-app-512.png" alt="Elsehold app icon" width="144" height="144"></a>
+<a href="https://elsehold.residual-labs.fr/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/brands/elsehold-dark.png">
+  <img src="./assets/brands/elsehold-light.png" alt="Elsehold" width="360">
+</picture></a>
 
 Split a file into three data fragments and one XOR parity fragment. Elsehold restores the file from any three intact, distinct fragments from the same set and verifies the result with SHA-256. The browser app also helps you test loss scenarios before relying on a backup.
 
@@ -62,7 +65,10 @@ A notebook and progress dashboard with handwriting, typed notes, PDF export, goa
 
 ### Residual Audit
 
-<a href="https://audit.residual-labs.fr/"><img src="https://raw.githubusercontent.com/zakariagharzouli/elsehold-restoration-hub/main/public/brand/outils/audit.svg" alt="Residual Audit logo" width="96" height="96"></a>
+<a href="https://audit.residual-labs.fr/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/brands/audit-dark.png">
+  <img src="./assets/brands/audit-light.png" alt="Residual Audit" width="360">
+</picture></a>
 
 Residual Audit checks a website's performance, search visibility, and publicly observable security signals. It reports the findings so teams can prioritize fixes.
 
@@ -70,7 +76,10 @@ Residual Audit checks a website's performance, search visibility, and publicly o
 
 ### Residual Reach
 
-<a href="https://reach.residual-labs.fr/"><img src="https://raw.githubusercontent.com/zakariagharzouli/elsehold-restoration-hub/main/public/brand/outils/reach.svg" alt="Residual Reach logo" width="96" height="96"></a>
+<a href="https://reach.residual-labs.fr/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/brands/reach-dark.png">
+  <img src="./assets/brands/reach-light.png" alt="Residual Reach" width="360">
+</picture></a>
 
 Residual Reach helps teams find local B2B prospects and prepare tailored outreach drafts using technical website audit findings. Teams can review the drafts before sending.
 
