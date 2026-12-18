@@ -97,22 +97,56 @@ Residual QR creates dynamic QR codes. The printed code stays the same, and you c
 
 It supports ten content types: links, contact cards (vCard), Wi-Fi access, WhatsApp, SMS, phone calls, plain text, email, events, and locations. A free checker reads a QR code before you open it and flags suspicious destinations.
 
-**Scene collection.** Each design draws the code with its own module shape, colors, and center illustration. All ten codes below are real and open [qr.residual-labs.fr](https://qr.residual-labs.fr/) when scanned.
+**3D scenes.** Every Residual QR design is a small animated 3D scene built on a real QR code: koi swimming across a pond, a rocket taking off, a hive with its bees, a spinning record. Tap the scene and it flattens into the code, ready to scan.
 
 <table>
   <tr>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/residual.png" alt="Residual scene QR code" width="140"></a><br><sub>Residual</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/hanami.png" alt="Hanami scene QR code" width="140"></a><br><sub>Hanami</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/cosmos.png" alt="Cosmos scene QR code" width="140"></a><br><sub>Cosmos</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/koi.png" alt="Koi scene QR code" width="140"></a><br><sub>Koi</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/luna.png" alt="Luna scene QR code" width="140"></a><br><sub>Luna</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/residual.gif" alt="Residual animated 3D QR scene" width="150"></a><br><sub>Residual</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/hanami.gif" alt="Hanami animated 3D QR scene" width="150"></a><br><sub>Hanami</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/cosmos.gif" alt="Cosmos animated 3D QR scene" width="150"></a><br><sub>Cosmos</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/koi.gif" alt="Koi animated 3D QR scene" width="150"></a><br><sub>Koi</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/luna.gif" alt="Luna animated 3D QR scene" width="150"></a><br><sub>Luna</sub></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/metro.png" alt="Metro scene QR code" width="140"></a><br><sub>Metro</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/nectar.png" alt="Nectar scene QR code" width="140"></a><br><sub>Nectar</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/recif.png" alt="Récif scene QR code" width="140"></a><br><sub>Récif</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/flore.png" alt="Flore scene QR code" width="140"></a><br><sub>Flore</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/vinyle.png" alt="Vinyle scene QR code" width="140"></a><br><sub>Vinyle</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/metro.gif" alt="Metro animated 3D QR scene" width="150"></a><br><sub>Metro</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/nectar.gif" alt="Nectar animated 3D QR scene" width="150"></a><br><sub>Nectar</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/recif.gif" alt="Récif animated 3D QR scene" width="150"></a><br><sub>Récif</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/flore.gif" alt="Flore animated 3D QR scene" width="150"></a><br><sub>Flore</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/vinyle.gif" alt="Vinyle animated 3D QR scene" width="150"></a><br><sub>Vinyle</sub></td>
+  </tr>
+</table>
+
+**Atlas collection.** 480 more scenes of monuments, landscapes, wonders, and flags from around the world.
+
+<table>
+  <tr>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/eiffel.gif" alt="Tour Eiffel animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Tour Eiffel</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/colisee.gif" alt="Colosseum animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Colosseum</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/liberty.gif" alt="Statue of Liberty animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Statue of Liberty</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/taj.gif" alt="Taj Mahal animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Taj Mahal</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/fuji.gif" alt="Mount Fuji animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Mount Fuji</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/mont-saint-michel.gif" alt="Mont-Saint-Michel animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Mont-Saint-Michel</sub></td>
+  </tr>
+</table>
+
+**Scan view.** The same ten designs, flattened. Each one is a real code that opens [qr.residual-labs.fr](https://qr.residual-labs.fr/).
+
+<table>
+  <tr>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/residual.png" alt="Residual scene QR code" width="96"></a><br><sub>Residual</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/hanami.png" alt="Hanami scene QR code" width="96"></a><br><sub>Hanami</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/cosmos.png" alt="Cosmos scene QR code" width="96"></a><br><sub>Cosmos</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/koi.png" alt="Koi scene QR code" width="96"></a><br><sub>Koi</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/luna.png" alt="Luna scene QR code" width="96"></a><br><sub>Luna</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/metro.png" alt="Metro scene QR code" width="96"></a><br><sub>Metro</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/nectar.png" alt="Nectar scene QR code" width="96"></a><br><sub>Nectar</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/recif.png" alt="Récif scene QR code" width="96"></a><br><sub>Récif</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/flore.png" alt="Flore scene QR code" width="96"></a><br><sub>Flore</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/vinyle.png" alt="Vinyle scene QR code" width="96"></a><br><sub>Vinyle</sub></td>
   </tr>
 </table>
 
