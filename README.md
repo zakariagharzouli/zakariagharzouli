@@ -101,18 +101,18 @@ It supports ten content types: links, contact cards (vCard), Wi-Fi access, Whats
 
 <table>
   <tr>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/residual.gif" alt="Residual animated 3D QR scene" width="150"></a><br><sub>Residual</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/hanami.gif" alt="Hanami animated 3D QR scene" width="150"></a><br><sub>Hanami</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/cosmos.gif" alt="Cosmos animated 3D QR scene" width="150"></a><br><sub>Cosmos</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/koi.gif" alt="Koi animated 3D QR scene" width="150"></a><br><sub>Koi</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/luna.gif" alt="Luna animated 3D QR scene" width="150"></a><br><sub>Luna</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/residual.webp" alt="Residual animated 3D QR scene" width="150"></a><br><sub>Residual</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/hanami.webp" alt="Hanami animated 3D QR scene" width="150"></a><br><sub>Hanami</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/cosmos.webp" alt="Cosmos animated 3D QR scene" width="150"></a><br><sub>Cosmos</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/koi.webp" alt="Koi animated 3D QR scene" width="150"></a><br><sub>Koi</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/luna.webp" alt="Luna animated 3D QR scene" width="150"></a><br><sub>Luna</sub></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/metro.gif" alt="Metro animated 3D QR scene" width="150"></a><br><sub>Metro</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/nectar.gif" alt="Nectar animated 3D QR scene" width="150"></a><br><sub>Nectar</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/recif.gif" alt="Récif animated 3D QR scene" width="150"></a><br><sub>Récif</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/flore.gif" alt="Flore animated 3D QR scene" width="150"></a><br><sub>Flore</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/vinyle.gif" alt="Vinyle animated 3D QR scene" width="150"></a><br><sub>Vinyle</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/metro.webp" alt="Metro animated 3D QR scene" width="150"></a><br><sub>Metro</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/nectar.webp" alt="Nectar animated 3D QR scene" width="150"></a><br><sub>Nectar</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/recif.webp" alt="Récif animated 3D QR scene" width="150"></a><br><sub>Récif</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/flore.webp" alt="Flore animated 3D QR scene" width="150"></a><br><sub>Flore</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/vinyle.webp" alt="Vinyle animated 3D QR scene" width="150"></a><br><sub>Vinyle</sub></td>
   </tr>
 </table>
 
@@ -120,14 +120,14 @@ It supports ten content types: links, contact cards (vCard), Wi-Fi access, Whats
 
 <table>
   <tr>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/eiffel.gif" alt="Tour Eiffel animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Tour Eiffel</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/colisee.gif" alt="Colosseum animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Colosseum</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/liberty.gif" alt="Statue of Liberty animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Statue of Liberty</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/eiffel.webp" alt="Tour Eiffel animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Tour Eiffel</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/colisee.webp" alt="Colosseum animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Colosseum</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/liberty.webp" alt="Statue of Liberty animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Statue of Liberty</sub></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/taj.gif" alt="Taj Mahal animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Taj Mahal</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/fuji.gif" alt="Mount Fuji animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Mount Fuji</sub></td>
-    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/mont-saint-michel.gif" alt="Mont-Saint-Michel animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Mont-Saint-Michel</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/taj.webp" alt="Taj Mahal animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Taj Mahal</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/fuji.webp" alt="Mount Fuji animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Mount Fuji</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/3d/mont-saint-michel.webp" alt="Mont-Saint-Michel animated 3D QR scene from the Atlas collection" width="150"></a><br><sub>Mont-Saint-Michel</sub></td>
   </tr>
 </table>
 
