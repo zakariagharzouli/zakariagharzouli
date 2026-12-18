@@ -72,7 +72,53 @@ A notebook and progress dashboard with handwriting, typed notes, PDF export, goa
 
 Residual Audit checks a website's performance, search visibility, and publicly observable security signals. It reports the findings so teams can prioritize fixes.
 
-[Residual Audit](https://audit.residual-labs.fr/) · [API documentation](https://audit.residual-labs.fr/docs)
+<a href="https://audit.residual-labs.fr/"><img src="./assets/audit/hero.jpg" alt="Residual Audit home page: enter a website address and get a free score without an account" width="720"></a>
+
+Enter a website address. Residual Audit queries public sources in parallel and returns a score for each area, a prioritized action plan, and a draft email you can send to the site owner.
+
+<a href="https://audit.residual-labs.fr/"><img src="./assets/audit/report.jpg" alt="Interactive report example for a fictional café, with an overall score and scores for security, performance, SEO, experience and brand" width="720"></a>
+
+<sub>The report above uses a fictional example site.</sub>
+
+Free tools check one area without an account: SPF and DMARC email records, whether AI crawlers can read a site, and HTTP security headers. The same checks are available to AI assistants through a public MCP server listed in the official MCP Registry.
+
+<a href="https://audit.residual-labs.fr/outils"><img src="./assets/audit/tools.jpg" alt="Free tools: SPF and DMARC, AI robots, HTTP security headers and MCP server" width="720"></a>
+
+[Residual Audit](https://audit.residual-labs.fr/) · [Free tools](https://audit.residual-labs.fr/outils) · [MCP server](https://audit.residual-labs.fr/outils/mcp) · [API documentation](https://audit.residual-labs.fr/docs)
+
+### Residual QR
+
+<a href="https://qr.residual-labs.fr/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/brands/qr-dark.png">
+  <img src="./assets/brands/qr-light.png" alt="Residual QR" width="360">
+</picture></a>
+
+Residual QR creates dynamic QR codes. The printed code stays the same, and you can change where it leads at any time. Each scan is counted, and a code can have a password, an expiry date, or a scan limit.
+
+It supports ten content types: links, contact cards (vCard), Wi-Fi access, WhatsApp, SMS, phone calls, plain text, email, events, and locations. A free checker reads a QR code before you open it and flags suspicious destinations.
+
+**Scene collection.** Each design draws the code with its own module shape, colors, and center illustration. All ten codes below are real and open [qr.residual-labs.fr](https://qr.residual-labs.fr/) when scanned.
+
+<table>
+  <tr>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/residual.png" alt="Residual scene QR code" width="140"></a><br><sub>Residual</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/hanami.png" alt="Hanami scene QR code" width="140"></a><br><sub>Hanami</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/cosmos.png" alt="Cosmos scene QR code" width="140"></a><br><sub>Cosmos</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/koi.png" alt="Koi scene QR code" width="140"></a><br><sub>Koi</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/luna.png" alt="Luna scene QR code" width="140"></a><br><sub>Luna</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/metro.png" alt="Metro scene QR code" width="140"></a><br><sub>Metro</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/nectar.png" alt="Nectar scene QR code" width="140"></a><br><sub>Nectar</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/recif.png" alt="Récif scene QR code" width="140"></a><br><sub>Récif</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/flore.png" alt="Flore scene QR code" width="140"></a><br><sub>Flore</sub></td>
+    <td align="center"><a href="https://qr.residual-labs.fr/"><img src="./assets/qr/vinyle.png" alt="Vinyle scene QR code" width="140"></a><br><sub>Vinyle</sub></td>
+  </tr>
+</table>
+
+AI assistants can check a QR code, generate an SVG, and manage dynamic codes through the Residual QR MCP server, listed in the official MCP Registry. Account tools require an API key.
+
+[Residual QR](https://qr.residual-labs.fr/) · [Developer documentation](https://qr.residual-labs.fr/developpeurs)
 
 ### Residual Reach
 
